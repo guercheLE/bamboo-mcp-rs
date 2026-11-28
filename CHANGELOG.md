@@ -5,6 +5,15 @@ All notable changes to this project are documented here. Format is based on
 via a dedicated `chore(release): bump version to X.Y.Z` commit tagged `vX.Y.Z`;
 each section below corresponds to one such release.
 
+## [0.9.1] - 2026-11-28
+
+### Fixed
+
+- `url` 2.5.9 (RUSTSEC-2026-0592: stack overflow in `Url::origin()`).
+- Contract tests no longer clear the whole environment, which broke
+  networking on Windows and blocked the 0.9.0 release artifacts. 0.9.0 was
+  tagged but never published to crates.io or GitHub Releases.
+
 ## [0.9.0] - 2026-11-28
 
 ### Fixed
