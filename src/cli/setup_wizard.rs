@@ -268,7 +268,7 @@ fn print_mcp_client_config(
                 }
             });
             println!("\nMCP client config (stdio):");
-            println!("{}", serde_json::to_string_pretty(&config).unwrap());
+            println!("{config:#}");
 
             let cli_args = env
                 .iter()
@@ -296,7 +296,7 @@ fn print_mcp_client_config(
                 "\nMCP client config (http) — adjust the host/port to match how you run \
                  `bamboo-mcp http`:"
             );
-            println!("{}", serde_json::to_string_pretty(&config).unwrap());
+            println!("{config:#}");
             println!(
                 "Credentials are never read from local config/env over HTTP transport — \
                  every request must carry its own \"{header_name}\" header."
