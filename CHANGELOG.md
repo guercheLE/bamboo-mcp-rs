@@ -5,6 +5,13 @@ All notable changes to this project are documented here. Format is based on
 via a dedicated `chore(release): bump version to X.Y.Z` commit tagged `vX.Y.Z`;
 each section below corresponds to one such release.
 
+## [0.9.2] - 2026-11-28
+
+### Fixed
+
+- Release builds for macOS (aarch64) run on `macos-15`; GitHub retired the
+  `macos-14` runner, so the 0.9.1 release artifacts were never built.
+
 ## [0.9.1] - 2026-11-28
 
 ### Fixed
